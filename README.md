@@ -53,7 +53,7 @@ RCSS/
 ### Mapping Between Paper Terminology and Code Classes
 * **RCSS / LogPSD Real-vs-Synthetic Dataset:** `RealFake_KSpace_Dataset` in `src/dataset.py` (`use_global_subtraction=True` for RCSS, `False` for uncentered LogPSD, `kspace=False` for spatial MRI).
 * **MLP-Mixer3D (Linear Head):** `KSpaceMLPMixer3D` in `src/model.py`.
-* **MLP-Mixer-CH (Normalized Cosine Head, $s = 30$):** `KSpaceMLPMixer3D_ArcFace` in `src/model.py` (invoked without labels during binary training in `RealFakeTrainer`, returning the bias-free scaled cosine logit $s \frac{\mathbf{z}^\top \mathbf{w}_{\cos}}{\|\mathbf{z}\|_2 \|\mathbf{w}_{\cos}\|_2}$).
+* **MLP-Mixer-CH (Normalized Cosine Head, s = 30):** `KSpaceMLPMixer3D_ArcFace` in `src/model.py` (invoked without labels during binary training in `RealFakeTrainer`, returning the bias-free scaled cosine logit $`s \frac{\mathbf{z}^\top \mathbf{w}_{\cos}}{\lVert \mathbf{z} \rVert_2 \lVert \mathbf{w}_{\cos} \rVert_2}`$).
 * **3D CNN Baselines:** `SpatialMRIClassifier` / `KSpaceMRIClassifier` (3D ResNet-18), `MobileNetMRIClassifier` (3D MobileNetV2), and `ShuffleNetMRIClassifier` (3D ShuffleNetV2) in `src/model.py` and `src/basic_resnet.py`.
 * **Trainers:** `RealFakeTrainer` (primary cross-dataset and single-manufacturer detection), `KSpaceModelTrainer` (six-class scanner reference ablation), and `GenderModelTrainer` (leave-one-manufacturer-out auxiliary task) in `src/trainer.py`.
 
