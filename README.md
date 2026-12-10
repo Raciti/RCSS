@@ -84,11 +84,13 @@ RCSS/
 If you use this code or find our work useful, please cite:
 
 ```bibtex
-@inproceedings{raciti2027rcss,
-  title     = {Reference-Centered Spectral Signature for Detecting Synthetic 3D Brain MRI},
-  author    = {Raciti, Riccardo and Guarnera, Francesco and Rundo, Francesco and Guarnera, Luca and Battiato, Sebastiano},
-  booktitle = {Medical Imaging with Deep Learning (MIDL)},
-  year      = {2027},
-  note      = {Under Review}
+@misc{raciti2026rcss,
+  title         = {Reference-Centered Spectral Signature for Detecting Synthetic 3D Brain {MRI}},
+  author        = {Raciti, Riccardo and Guarnera, Francesco and Rundo, Francesco and Guarnera, Luca and Battiato, Sebastiano},
+  year          = {2026},
+  eprint        = {2607.29541v3},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CV},
+  url           = {https://arxiv.org/abs/2607.29541v3}
 }
 ```
